@@ -1,4 +1,4 @@
-![](https://github.com/mayzh01/somethingWIthObjc/blob/master/main.png)    
+![](https://github.com/mayzh01/somethingWIthObjc/blob/master/main.png)  
 aobj:<AAObj: 0x101e018c0>.   
 bobj:<BBObj: 0x101e005a0>.   
 aaCls:<AAObj: 0x7ffeefbff548>.    
